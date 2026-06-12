@@ -75,15 +75,14 @@ Screenshots of each game are embedded below. These images are stored in the `scr
 
 ![BulletFrenzy 1](screenshots/bulletfrenzy_1.png)
 
+### Catch Diamonds
 ![BulletFrenzy 2](screenshots/bulletfrenzy_2.png)
 
-### Catch Diamonds
 
+### KickBuzz
 ![Catch Diamonds 1](screenshots/catch_diamonds_1.png)
 
 ![Catch Diamonds 2](screenshots/catch_diamonds_2.png)
-
-### KickBuzz
 
 ![KickBuzz 1](screenshots/kickbuzz_1.png)
 
