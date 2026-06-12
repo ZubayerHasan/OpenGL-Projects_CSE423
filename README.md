@@ -69,16 +69,27 @@ Each game has unique controls. Launch any game to see the on-screen instructions
 
 ## 📸 Screenshots
 
-Screenshots of each game are available in the `screenshots/` folder.
+Screenshots of each game are embedded below. These images are stored in the `screenshots/` folder.
 
-- `screenshots/bulletfrenzy_1.png`
-- `screenshots/bulletfrenzy_2.png`
-- `screenshots/catch_diamonds_1.png`
-- `screenshots/catch_diamonds_2.png`
-- `screenshots/kickbuzz_1.png`
-- `screenshots/kickbuzz_2.png`
+### BulletFrenzy
 
-> If you have different screenshot names, rename them to these filenames for consistent documentation.
+![BulletFrenzy 1](screenshots/bulletfrenzy_1.png)
+
+![BulletFrenzy 2](screenshots/bulletfrenzy_2.png)
+
+### Catch Diamonds
+
+![Catch Diamonds 1](screenshots/catch_diamonds_1.png)
+
+![Catch Diamonds 2](screenshots/catch_diamonds_2.png)
+
+### KickBuzz
+
+![KickBuzz 1](screenshots/kickbuzz_1.png)
+
+![KickBuzz 2](screenshots/kickbuzz_2.png)
+
+> If your screenshot files use different names, rename them to the listed filenames for consistent documentation.
 
 ## 👨‍💻 Development
 
